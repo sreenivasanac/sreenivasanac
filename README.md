@@ -120,10 +120,10 @@ Three.js model of a one-bedroom apartment with dollhouse, plan and first-person 
 *   **Stack**: Three.js, WebGL.
 *   [Live](https://apartment.pragnyalabs.com/)
 
-### 🪔 [Sandhyāvandanam — Guided Practice Web App](https://github.com/sreenivasanac/sandhyavandanam)
-Guides practitioners through Sandhyāvandanam step by step, with mantras in the script of your choice, transliteration and meanings.
-*   **Stack**: React, TypeScript, Tailwind CSS, PWA.
-*   [Live](https://sandhya.pragnyalabs.com/)
+### 🪔 [Sandhyāvandanam — Guided Practice App for Web, iPhone and Android](https://github.com/sreenivasanac/sandhyavandanam)
+Guides practitioners through Sandhyāvandanam step by step, with mantras in the script of your choice, transliteration, meanings and chant audio.
+*   **Stack**: React, TypeScript, Tailwind CSS, PWA, Capacitor.
+*   [Live](https://sandhya.pragnyalabs.com/) · [App Store](https://apps.apple.com/app/sandhyavandanam-guide/id6839481751) · [Google Play](https://play.google.com/store/apps/details?id=com.pragnyalabs.sandhya)
 
 ### 🗂️ [FileVyasa — AI-Powered Local File Organizer](https://github.com/sreenivasanac/file-vyasa)
 Desktop assistant for local file organization using content-aware extraction and clustering.
