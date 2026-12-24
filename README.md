@@ -94,7 +94,12 @@ I am a continuous learner, always in **sponge mode** 🧽 – absorbing new know
 </p>
 <p align="center">
   <a href="https://eklavya.pragnyalabs.com/"><img src="assets/projects/eklavya.jpg" width="49%" alt="Eklavya's website: the spoken request “Hey Drona, show me the video for pistol squat” beside the app's one screen" /></a>
+  <a href="https://github.com/sreenivasanac/t3-triage-frontend"><img src="assets/projects/t3-triage.jpg" width="49%" alt="T3 Code's default sidebar and Triage side by side in light and dark themes" /></a>
 </p>
+
+### 🧭 [Triage — A Calmer Sidebar for T3 Code](https://github.com/sreenivasanac/t3-triage-frontend)
+Custom frontend for the T3 Code desktop app. Lists threads waiting on your input, approvals, or review first under Needs you, shows the agent's question on the second line, and keeps hover actions behind one ⋯ menu with ⌘. keyboard shortcuts.
+*   **Stack**: React, TypeScript, CSS layers, T3 Code.
 
 ### 🏋️ [Eklavya — Voice Gym Coach That Works Your Gym's App](https://github.com/sreenivasanac/eklavya)
 Android voice coach. Say "Hey Drona, show me the video for pistol squat" and it finds the exercise in your gym's app and plays the demo; say "count my squats" and it counts reps through the front camera and corrects your form.
