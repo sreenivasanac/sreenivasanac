@@ -101,6 +101,10 @@ I am a continuous learner, always in **sponge mode** 🧽 – absorbing new know
 Custom frontend for the T3 Code desktop app. Lists threads waiting on your input, approvals, or review first under Needs you, shows the agent's question on the second line, and keeps hover actions behind one ⋯ menu with ⌘. keyboard shortcuts.
 *   **Stack**: React, TypeScript, CSS layers, T3 Code.
 
+### 🗳️ [Vikalpa — Decision Cards for Coding Agents](https://github.com/sreenivasanac/vikalpa-decision-cards)
+Interactive decision cards for coding agents: choices with charts, rankings, budgets, forms, proof and plans, answered inline in the agent's thread instead of in prose. An MCP App server that works in T3 Code, Claude Code, Claude desktop and ChatGPT, runs locally and sends nothing to the internet.
+*   **Stack**: TypeScript, React, MCP Apps SDK, zod, Vite.
+
 ### 🏋️ [Eklavya — Voice Gym Coach That Works Your Gym's App](https://github.com/sreenivasanac/eklavya)
 Android voice coach. Say "Hey Drona, show me the video for pistol squat" and it finds the exercise in your gym's app and plays the demo; say "count my squats" and it counts reps through the front camera and corrects your form.
 *   **Stack**: Kotlin, Android accessibility service, OpenAI GPT-Live, TypeSafe Jev, MediaPipe pose on the phone.
