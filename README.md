@@ -86,7 +86,7 @@ I am a continuous learner, always in **sponge mode** 🧽 – absorbing new know
 
 <p align="center">
   <a href="https://callenvoy.pragnyalabs.com/"><img src="assets/projects/callenvoy.jpg" width="49%" alt="CallEnvoy landing page with a transcript of an AI phone call" /></a>
-  <a href="https://reviews.pragnyalabs.com/"><img src="assets/projects/review-sieve.jpg" width="49%" alt="Review Sieve audit of a business's reviews" /></a>
+  <a href="https://reviews.pragnyalabs.com/"><img src="assets/projects/hamsa-reviews.jpg" width="49%" alt="Hamsa Reviews brief of a car dealer" /></a>
 </p>
 <p align="center">
   <a href="https://deskrecall.pragnyalabs.com/"><img src="assets/projects/deskrecall.jpg" width="49%" alt="DeskRecall profiles window" /></a>
@@ -115,9 +115,10 @@ Any MCP client (Claude Code, Codex, Claude Desktop, Grok) asks it to call a busi
 *   **Stack**: FastAPI, Pipecat, Twilio, Deepgram, GPT-4.1, MCP.
 *   [Live](https://callenvoy.pragnyalabs.com/)
 
-### 🔎 [Review Sieve — Honest Ratings from Model-Judged Reviews](https://reviews.pragnyalabs.com/)
-Reads a business's reviews on Google Maps, Yelp, Tripadvisor and Trustpilot and has models judge each one: an honest rating, the problems to watch for, and every review tagged genuine, generic, empty or suspicious.
-*   **Stack**: Python, a cheap model to tag every review and Grok to read only the genuine ones.
+### 🔎 [Hamsa Reviews — What Real Customers Ran Into](https://github.com/sreenivasanac/hamsa-reviews)
+Look up a local business and read what its genuine reviews warn about, what rating they support, and what to ask before you commit. Reads Google Maps, Yelp, Tripadvisor, Trustpilot and Reddit.
+*   **Stack**: FastAPI, SQLite, React, TypeScript, a small model to label every review and Grok to read only the genuine ones.
+*   [Live](https://reviews.pragnyalabs.com/)
 
 ### 🪟 [DeskRecall — Window Layouts That Come Back](https://github.com/sreenivasanac/deskrecall)
 macOS menu bar app that restores your window layout for whichever displays are connected: the right display, the right Mission Control desktop, the right size.
